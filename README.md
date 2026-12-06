@@ -15,6 +15,16 @@
 
 ---
 
+## 历史回测研究结果（脱敏归一化样本）
+
+> 以下图表均基于严格零未来函数本地历史回测（包含退市股、PIT 首次公告日对齐及 A 股 T+1 / 涨跌停 / 佣金 / 印花税 / 滑点约束），仅展示**基准 `1.000` 的归一化相对表现**与阶段消融对比，代表历史样本研究结果，不构成任何投资建议。
+
+![右侧趋势策略研究：归一化净值与回撤对比](./assets/nav_and_drawdown_study.png)
+
+![策略研究消融对比：从纯 K 线基线到微观量价风控](./assets/ablation_metrics_study.png)
+
+---
+
 ## 实盘归一化绩效概览（仅统计已平仓交易）
 
 <!-- AUTO-STATS-START -->
@@ -34,12 +44,16 @@
 
 ```text
 quant-learning-journal/
-├── README.md                                  # 研究路线与脱敏绩效总览
+├── README.md                                  # 研究路线、历史研究图表与实盘脱敏绩效总览
+├── assets/
+│   ├── nav_and_drawdown_study.png             # 归一化净值曲线与水下回撤对比（基准 1.000）
+│   └── ablation_metrics_study.png             # 4 阶段策略消融核心指标对比
 ├── notes/
 │   ├── 01-backtest-pitfalls-and-pit.md        # 回测工程避坑：零未来函数、PIT 与幸存者偏差
 │   └── 02-data-collection-and-rate-limit.md   # 本地行情库构建与防风控增量采集实践
 ├── reviews/
-│   └── TEMPLATE_weekly_review.md              # 脱敏周度/阶段复盘模板（后续由脚本自动生成月报/周报）
+│   ├── performance_summary.md                 # 已平仓实盘脱敏汇总表（由脚本自动更新）
+│   └── TEMPLATE_weekly_review.md              # 脱敏周度/阶段复盘模板
 └── cases/
     └── TEMPLATE_trade_case.md                 # 已平仓经典案例定性复盘模板
 ```
