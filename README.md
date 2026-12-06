@@ -53,6 +53,8 @@ quant-learning-journal/
 │   └── 02-data-collection-and-rate-limit.md   # 本地行情库构建与防风控增量采集实践
 ├── reviews/
 │   ├── performance_summary.md                 # 已平仓实盘脱敏汇总表（由脚本自动更新）
+│   ├── DAILY_MARKET_SENSE_TEMPLATE.md         # 每日 3 分钟大盘盘感刻意练习模板与示范
+│   ├── market_sense_2026-12.md                # 2026 年 12 月大盘盘感实战打卡本
 │   └── TEMPLATE_weekly_review.md              # 脱敏周度/阶段复盘模板
 └── cases/
     └── TEMPLATE_trade_case.md                 # 已平仓经典案例定性复盘模板
